@@ -4,16 +4,13 @@ $username = "root";
 $password = "";
 $dbname = "ramos_db";
 
-// Create connection
 $conn = mysqli_connect($servername, $username, $password, $dbname);
 
-// Check connection
 if (!$conn) {
     die("Connection failed: " . mysqli_connect_error());
 }
 
-// Fetch data
-$sql = "SELECT id, name, email, password, contact, gender FROM users";
+$sql = "SELECT id, name, email, password, contact, gender FROM usertbl";
 $result = mysqli_query($conn, $sql);
 ?>
 
@@ -74,3 +71,4 @@ $result = mysqli_query($conn, $sql);
 <?php
 mysqli_close($conn);
 ?>
+
